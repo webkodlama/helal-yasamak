@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kaliteli Yaşam - Helal yaşam ve helal yemek konusunda bilgilendirme platformu. Sağlıklı, bilinçli ve helal bir yaşam için rehberiniz.">
+    <meta name="keywords" content="helal yaşam, helal yemek, helal gıda, sağlıklı yaşam, islami yaşam, helal beslenme, kaliteli yaşam">
+    <meta name="author" content="Kaliteli Yaşam">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Kaliteli Yaşam - Helal Yaşam ve Helal Yemek Rehberi">
+    <meta property="og:description" content="Helal yaşam ve helal yemek konusunda kapsamlı bilgilendirme platformu">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kaliteli Yaşam - Helal Yaşam Rehberi">
+    <meta name="twitter:description" content="Helal yaşam ve helal yemek için kapsamlı rehber">
+    
+    <title>Kaliteli Yaşam - Helal Yaşam ve Helal Yemek Rehberi</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☪️</text></svg>">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Kaliteli Yaşam",
+        "description": "Helal yaşam ve helal yemek konusunda bilgilendirme platformu",
+        "url": "https://kaliteliyasam.com"
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="crescent"></div>
+            <div class="star">★</div>
+        </div>
+        <p class="loading-text">Yükleniyor...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Kaliteli Yaşam Ana Sayfa">
+                <div class="logo-icon">
+                    <span class="logo-crescent">☪</span>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">KALİTELİ</span>
+                    <span class="logo-sub">YAŞAM</span>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#helal-yemek" class="nav-link">Helal Yemek</a></li>
+                <li><a href="#helal-yasam" class="nav-link">Helal Yaşam</a></li>
+                <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="anasayfa" class="hero">
+        <div class="hero-bg">
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-down">
+                    <span>✦</span>
+                    <span>Bilinçli Yaşam</span>
+                    <span>✦</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    <span class="title-line">Helal Yaşamın</span>
+                    <span class="title-line highlight">Adresine Hoşgeldiniz</span>
+                </h1>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                    Sağlıklı, bilinçli ve helal bir yaşam için kapsamlı rehberiniz. 
+                    Yemekten günlük hayata, her konuda doğru bilgiye ulaşın.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#helal-yemek" class="btn btn-primary">
+                        <span>Keşfetmeye Başla</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <a href="#hakkimizda" class="btn btn-secondary">
+                        <span>Biz Kimiz?</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-item">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Helal Ürün</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Tarif</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Mutlu Ziyaretçi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+
+    <!-- Helal Yemek Section -->
+    <section id="helal-yemek" class="section helal-yemek-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">🍽️ Beslenme</span>
+                <h2 class="section-title">Helal Yemek Nedir?</h2>
+                <p class="section-subtitle">
+                    Helal yemek, sadece et ürünleriyle sınırlı değildir. 
+                    Temiz, sağlıklı ve helal kaynaklardan elde edilen tüm gıdaları kapsar.
+                </p>
+            </div>
+
+            <div class="food-grid">
+                <!-- Helal Yemek Kartları -->
+                <div class="food-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="food-card-icon">
+                        <span>🥩</span>
+                    </div>
+                    <h3>Helal Et ve Ürünleri</h3>
+                    <p>
+                        Kurban edilirken "Bismillah, Allahu Ekber" denilerek kesilen, 
+                        kanı tamamen akıtılan hayvanların etleri helaldir. 
+                        Domuz eti ve türevleri kesinlikle haramdır.
+                    </p>
+                    <ul class="food-list">
+                        <li><span class="check">✓</span> Usulüne göre kesilmiş sığır eti</li>
+                        <li><span class="check">✓</span> Helal tavuk ve hindi</li>
+                        <li><span class="check">✓</span> Deniz ürünleri (çoğu mezhepte helal)</li>
+                        <li><span class="cross">✗</span> Domuz ve türevleri</li>
+                    </ul>
+                </div>
+
+                <div class="food-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="food-card-icon">
+                        <span>🥗</span>
+                    </div>
+                    <h3>Sebze ve Meyveler</h3>
+                    <p>
+                        Tüm sebze ve meyveler doğal haliyle helaldir. 
+                        Ancak işlenmiş ürünlerde katkı maddelerine dikkat edilmelidir.
+                    </p>
+                    <ul class="food-list">
+                        <li><span class="check">✓</span> Organik sebzeler</li>
+                        <li><span class="check">✓</span> Doğal meyveler</li>
+                        <li><span class="check">✓</span> Kuruyemişler</li>
+                        <li><span class="check">✓</span> Bakliyatlar</li>
+                    </ul>
+                </div>
+
+                <div class="food-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="food-card-icon">
+                        <span>🥛</span>
+                    </div>
+                    <h3>Süt ve Süt Ürünleri</h3>
+                    <p>
+                        Helal hayvanlardan elde edilen süt ve ürünleri helaldir. 
+                        Peynir, yoğurt gibi ürünlerde hayvansal maya kullanımına dikkat edilmelidir.
+                    </p>
+                    <ul class="food-list">
+                        <li><span class="check">✓</span> Doğal süt</li>
+                        <li><span class="check">✓</span> Helal peynirler</li>
+                        <li><span class="check">✓</span> Tereyağı</li>
+                        <li><span class="check">✓</span> Yoğurt</li>
+                    </ul>
+                </div>
+
+                <div class="food-card warning-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="food-card-icon">
+                        <span>⚠️</span>
+                    </div>
+                    <h3>Dikkat Edilmesi Gerekenler</h3>
+                    <p>
+                        Günümüzde birçok işlenmiş gıda ürününde haram maddeler bulunabilir. 
+                        Etiket okuma alışkanlığı edinmek önemlidir.
+                    </p>
+                    <ul class="food-list warning-list">
+                        <li><span class="warning">!</span> Domuz yağı içeren ürünler</li>
+                        <li><span class="warning">!</span> Alkol kullanılan soslar</li>
+                        <li><span class="warning">!</span> Hayvansal maya (kaynağı belirsiz)</li>
+                        <li><span class="warning">!</span> Helal sertifikası olmayan ürünler</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Helal Beslenme İpuçları -->
+            <div class="tips-section" data-aos="fade-up">
+                <h3 class="tips-title">🌟 Helal Beslenme İpuçları</h3>
+                <div class="tips-grid">
+                    <div class="tip-item">
+                        <div class="tip-number">01</div>
+                        <h4>Etiket Okuyun</h4>
+                        <p>Ürün ambalajlarındaki içerik listesini dikkatlice okuyun.</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">02</div>
+                        <h4>Helal Sertifikası Arayın</h4>
+                        <p>Helal sertifikalı ürünleri tercih edin.</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">03</div>
+                        <h4>Güvenilir Kaynaklardan Alın</h4>
+                        <p>Bildiğiniz, güvendiğiniz marketleri tercih edin.</p>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-number">04</div>
+                        <h4>Sorun ve Araştırın</h4>
+                        <p>Şüphelendiğiniz ürünler hakkında bilgi edinin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Helal Yaşam Section -->
+    <section id="helal-yasam" class="section helal-yasam-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">☪️ Yaşam Tarzı</span>
+                <h2 class="section-title">Helal Yaşamak</h2>
+                <p class="section-subtitle">
+                    Helal yaşam sadece yemekle sınırlı değildir. 
+                    Kazanç, ilişkiler, tüketim ve tüm hayatımızı kapsar.
+                </p>
+            </div>
+
+            <div class="life-content">
+                <!-- Helal Kazanç -->
+                <div class="life-block" data-aos="fade-right">
+                    <div class="life-block-visual">
+                        <div class="life-icon-circle">
+                            <span>💼</span>
+                        </div>
+                        <div class="life-pattern"></div>
+                    </div>
+                    <div class="life-block-content">
+                        <h3>Helal Kazanç</h3>
+                        <p>
+                            Helal kazanç, insanların haklarını çiğnemeden, 
+                            haram yollara başvurmadan elde edilen gelirdir. 
+                            Terimin karşılığı, alın teri dökerek çalışmaktır.
+                        </p>
+                        <ul class="life-list">
+                            <li>Dürüst ticaret yapmak</li>
+                            <li>Faizsiz işlemler</li>
+                            <li>Kumar ve şans oyunlarından uzak durmak</li>
+                            <li>Adil fiyatlandırma</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Helal Tüketim -->
+                <div class="life-block reverse" data-aos="fade-left">
+                    <div class="life-block-content">
+                        <h3>Helal Tüketim</h3>
+                        <p>
+                            Aldığımız her ürünün helal olması gerekir. 
+                            Giyimden kozmetiğe, teknolojiden eğlenceye 
+                            kadar tüm tüketim alışkanlıklarımızı gözden geçirmeliyiz.
+                        </p>
+                        <ul class="life-list">
+                            <li>Helal sertifikalı ürünler</li>
+                            <li>Etik üretim desteklemek</li>
+                            <li>İhtiyaç dışı tüketimden kaçınmak</li>
+                            <li>İsraf etmemek</li>
+                        </ul>
+                    </div>
+                    <div class="life-block-visual">
+                        <div class="life-icon-circle">
+                            <span>🛒</span>
+                        </div>
+                        <div class="life-pattern"></div>
+                    </div>
+                </div>
+
+                <!-- Sağlıklı Yaşam -->
+                <div class="life-block" data-aos="fade-right">
+                    <div class="life-block-visual">
+                        <div class="life-icon-circle">
+                            <span>💪</span>
+                        </div>
+                        <div class="life-pattern"></div>
+                    </div>
+                    <div class="life-block-content">
+                        <h3>Sağlıklı Yaşam</h3>
+                        <p>
+                            Vücudumuz Allah'ın bir emaneti. 
+                            Sağlıklı beslenmek, spor yapmak ve zararlı alışkanlıklardan 
+                            uzak durmak helal yaşamın bir parçasıdır.
+                        </p>
+                        <ul class="life-list">
+                            <li>Düzenli spor yapmak</li>
+                            <li>Sağlıklı beslenmek</li>
+                            <li>Sigara ve alkolden uzak durmak</li>
+                            <li>Yeterli uyku</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Günlük Hayatta Helal Yaşam -->
+                <div class="life-block reverse" data-aos="fade-left">
+                    <div class="life-block-content">
+                        <h3>Günlük Hayatta Helal Yaşam</h3>
+                        <p>
+                            Helal yaşam, her anımızı kuşatan bir bilinç halidir. 
+                            İlişkilerimizden iş hayatımıza, sosyal medyadan 
+                            eğlence anlayışımıza kadar her alanda geçerlidir.
+                        </p>
+                        <ul class="life-list">
+                            <li>Dürüst iletişim</li>
+                            <li>Helal eğlence anlayışı</li>
+                            <li>Gıybetten uzak durmak</li>
+                            <li>Empati ve saygı</li>
+                        </ul>
+                    </div>
+                    <div class="life-block-visual">
+                        <div class="life-icon-circle">
+                            <span>🌟</span>
+                        </div>
+                        <div class="life-pattern"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Section -->
+    <section id="hakkimizda" class="section hakkimizda-section">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="about-logo-large">
+                        <span class="about-crescent">☪</span>
+                        <div class="about-logo-text">
+                            <span>KALİTELİ</span>
+                            <span>YAŞAM</span>
+                        </div>
+                    </div>
+                    <div class="about-decoration">
+                        <div class="deco-line"></div>
+                        <div class="deco-dot"></div>
+                        <div class="deco-line"></div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-badge">📖 Hakkımızda</span>
+                    <h2 class="section-title">Biz Kimiz?</h2>
+                    <p>
+                        <strong>Kaliteli Yaşam</strong> olarak, helal yaşam ve helal beslenme 
+                        konusunda toplumu bilinçlendirmeyi amaçlıyoruz. Modern yaşamın karmaşasında 
+                        doğru bilgiye ulaşmanın zorluğunu biliyoruz.
+                    </p>
+                    <p>
+                        Sitemizde; helal yemek nedir, nelere dikkat etmeliyiz, 
+                        günlük hayatta helal yaşam nasıl olur gibi konularda 
+                        <strong>kolay anlaşılır, pratik bilgiler</strong> sunuyoruz.
+                    </p>
+                    <p>
+                        Amacımız, herkesin helal ve sağlıklı bir yaşam sürmesi 
+                        için rehberlik etmek, doğru bilgiyi ulaşılabilir kılmaktır.
+                    </p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <span class="value-icon">✓</span>
+                            <span>Doğru Bilgi</span>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">✓</span>
+                            <span>Kolay Anlaşılır</span>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">✓</span>
+                            <span>Güvenilir Kaynak</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box" data-aos="zoom-in">
+                <h2>Helal Yaşam Yolculuğuna Başlayın</h2>
+                <p>
+                    Daha bilinçli, daha sağlıklı ve daha helal bir yaşam için 
+                    ilk adımı bugün atın. Bizimle iletişime geçin!
+                </p>
+                <a href="#iletisim" class="btn btn-white">
+                    <span>Bize Ulaşın</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Section -->
+    <section id="iletisim" class="section iletisim-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">📞 İletişim</span>
+                <h2 class="section-title">Bizimle İletişime Geçin</h2>
+                <p class="section-subtitle">
+                    Sorularınız, önerileriniz veya işbirliği talepleriniz için bize ulaşabilirsiniz.
+                </p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <span>📧</span>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-posta</h4>
+                            <a href="mailto:info@kaliteliyasam.com">info@kaliteliyasam.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <span>📱</span>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <a href="tel:+901234567890">+90 (123) 456 78 90</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <span>📍</span>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Adres</h4>
+                            <p>Türkiye</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Bizi Takip Edin</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <span>f</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <span>X</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <span>📷</span>
+                            </a>
+                            <a href="#" class="social-link" aria-label="YouTube">
+                                <span>▶</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Adınız Soyadınız</label>
+                            <input type="text" id="name" name="name" placeholder="Adınız Soyadınız" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Konu</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Konu Seçin</option>
+                                <option value="genel">Genel Bilgi</option>
+                                <option value="oneri">Öneri</option>
+                                <option value="sikayet">Şikayet</option>
+                                <option value="isbirligi">İşbirliği</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesajınız</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Mesajınızı yazın..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Gönder</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="footer-logo-icon">☪</span>
+                            <span class="footer-logo-text">KALİTELİ YAŞAM</span>
+                        </a>
+                        <p>
+                            Helal yaşam ve helal beslenme konusunda 
+                            kapsamlı bilgilendirme platformu.
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Hızlı Linkler</h4>
+                        <ul>
+                            <li><a href="#anasayfa">Ana Sayfa</a></li>
+                            <li><a href="#helal-yemek">Helal Yemek</a></li>
+                            <li><a href="#helal-yasam">Helal Yaşam</a></li>
+                            <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>İçerikler</h4>
+                        <ul>
+                            <li><a href="#helal-yemek">Helal Gıda Rehberi</a></li>
+                            <li><a href="#helal-yasam">Yaşam Tarzı</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">SSS</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Yasal</h4>
+                        <ul>
+                            <li><a href="#">Gizlilik Politikası</a></li>
+                            <li><a href="#">Kullanım Koşulları</a></li>
+                            <li><a href="#">Çerez Politikası</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> Kaliteli Yaşam. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Yukarı Çık">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
